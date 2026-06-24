@@ -1,1 +1,1 @@
-# -sso-spring-authorization-server
+# sso-spring-authorization-server
